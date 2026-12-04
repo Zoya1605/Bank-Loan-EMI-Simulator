@@ -9,20 +9,6 @@ A modular financial underwriting and EMI amortization engine built in **C++17 us
 - **Month-by-Month Amortization Schedule:** Exports full principal-vs-interest breakdown tables to `reports/<application_id>_amortization.txt`.
 - **Batch CSV Processing:** Reads bulk loan applications from `data/loan_applications.csv` and outputs an audited approval summary to `reports/loan_eligibility_summary.csv`.
 
-## Project Structure
-
-```text
-Bank-Loan-EMI-Simulator/
-├── src/
-│   ├── LoanApplication.h       # Data structures for loan inputs & underwriting outputs
-│   ├── LoanEngine.h            # Financial engine interface declarations
-│   ├── LoanEngine.cpp          # EMI math, FOIR rules, CSV parser & schedule exporter
-│   └── main.cpp                # Interactive & batch CLI runner
-├── data/
-│   └── loan_applications.csv   # Sample multi-applicant dataset
-├── reports/
-│   └── loan_eligibility_summary.csv # Pre-generated batch underwriting report
-└── README.md                   # Project documentation
 ```
 
 ## How to Compile & Run
