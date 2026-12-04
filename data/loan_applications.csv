@@ -1,0 +1,6 @@
+application_id,applicant_name,loan_type,monthly_income,existing_emi,credit_score,requested_amount,annual_interest_rate,tenure_months
+LN-1001,Aarav Kulkarni,Home,95000,12000,785,2800000,8.50,180
+LN-1002,Sneha Deshmukh,Education,55000,0,740,650000,9.25,60
+LN-1003,Rohan Patil,Personal,42000,14500,710,500000,13.50,36
+LN-1004,Meera Joshi,Auto,68000,5000,625,750000,10.20,60
+LN-1005,Vikram Shinde,Home,120000,18000,810,4200000,8.35,240

@@ -1,0 +1,6 @@
+application_id,applicant_name,loan_type,credit_score,requested_amount,tenure_months,monthly_emi,total_interest,post_loan_foir_pct,max_eligible_amount,status,remarks
+LN-1001,Aarav Kulkarni,Home,785,2800000.00,180,27572.71,2163087.58,41.66,4087498.71,APPROVED,"APPROVED: Meets credit score and FOIR repayment capacity rules."
+LN-1002,Sneha Deshmukh,Education,740,650000.00,60,13571.93,164315.80,24.68,1185348.55,APPROVED,"APPROVED: Meets credit score and FOIR repayment capacity rules."
+LN-1003,Rohan Patil,Personal,710,500000.00,36,16967.64,110835.15,74.92,129658.71,REJECTED,"REJECTED: Debt-to-income FOIR exceeds 45% limit."
+LN-1004,Meera Joshi,Auto,625,750000.00,60,16009.40,210564.18,30.90,1199295.01,REJECTED,"REJECTED: Credit score (625) below minimum threshold (650)."
+LN-1005,Vikram Shinde,Home,810,4200000.00,240,36044.91,4450779.08,45.04,5593017.16,APPROVED,"APPROVED: Meets credit score and FOIR repayment capacity rules."
